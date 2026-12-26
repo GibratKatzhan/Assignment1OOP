@@ -11,7 +11,7 @@ public class MyApplication {
         File file = new File("src/source");
 
         Scanner sc = new Scanner(file);
-        sc.useLocale(Locale.US); // so "3.5" is always parsed with a dot
+        sc.useLocale(Locale.US); 
         Shape shape = new Shape();
 
         while (sc.hasNext()) {
